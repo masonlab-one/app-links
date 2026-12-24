@@ -1,0 +1,34 @@
+#nullable enable
+const MasonLab.AspNetCore.AppLinks.AndroidRelations.GetLoginCredentials = "delegate_permission/common.get_login_creds" -> string!
+const MasonLab.AspNetCore.AppLinks.AndroidRelations.HandleAllUrls = "delegate_permission/common.handle_all_urls" -> string!
+const MasonLab.AspNetCore.AppLinks.AppLinksOptions.SectionName = "AppLinks" -> string!
+const Microsoft.AspNetCore.Builder.AppLinksEndpointRouteBuilderExtensions.AppleAppSiteAssociationPath = "/.well-known/apple-app-site-association" -> string!
+const Microsoft.AspNetCore.Builder.AppLinksEndpointRouteBuilderExtensions.AssetLinksPath = "/.well-known/assetlinks.json" -> string!
+MasonLab.AspNetCore.AppLinks.AndroidAppLink
+MasonLab.AspNetCore.AppLinks.AndroidAppLink.AndroidAppLink() -> void
+MasonLab.AspNetCore.AppLinks.AndroidAppLink.PackageName.get -> string!
+MasonLab.AspNetCore.AppLinks.AndroidAppLink.PackageName.set -> void
+MasonLab.AspNetCore.AppLinks.AndroidAppLink.Relations.get -> System.Collections.Generic.IList<string!>!
+MasonLab.AspNetCore.AppLinks.AndroidAppLink.Sha256CertFingerprints.get -> System.Collections.Generic.IList<string!>!
+MasonLab.AspNetCore.AppLinks.AndroidRelations
+MasonLab.AspNetCore.AppLinks.AppleAppLink
+MasonLab.AspNetCore.AppLinks.AppleAppLink.AppId.get -> string!
+MasonLab.AspNetCore.AppLinks.AppleAppLink.AppId.set -> void
+MasonLab.AspNetCore.AppLinks.AppleAppLink.AppleAppLink() -> void
+MasonLab.AspNetCore.AppLinks.AppleAppLink.ExcludedPaths.get -> System.Collections.Generic.IList<string!>!
+MasonLab.AspNetCore.AppLinks.AppleAppLink.Paths.get -> System.Collections.Generic.IList<string!>!
+MasonLab.AspNetCore.AppLinks.AppleAppLink.UniversalLinks.get -> bool
+MasonLab.AspNetCore.AppLinks.AppleAppLink.UniversalLinks.set -> void
+MasonLab.AspNetCore.AppLinks.AppleAppLink.WebCredentials.get -> bool
+MasonLab.AspNetCore.AppLinks.AppleAppLink.WebCredentials.set -> void
+MasonLab.AspNetCore.AppLinks.AppLinksOptions
+MasonLab.AspNetCore.AppLinks.AppLinksOptions.Android.get -> System.Collections.Generic.IList<MasonLab.AspNetCore.AppLinks.AndroidAppLink!>!
+MasonLab.AspNetCore.AppLinks.AppLinksOptions.Apple.get -> System.Collections.Generic.IList<MasonLab.AspNetCore.AppLinks.AppleAppLink!>!
+MasonLab.AspNetCore.AppLinks.AppLinksOptions.AppLinksOptions() -> void
+MasonLab.AspNetCore.AppLinks.AppLinksOptions.CacheDuration.get -> System.TimeSpan
+MasonLab.AspNetCore.AppLinks.AppLinksOptions.CacheDuration.set -> void
+Microsoft.AspNetCore.Builder.AppLinksEndpointRouteBuilderExtensions
+Microsoft.Extensions.DependencyInjection.AppLinksServiceCollectionExtensions
+static Microsoft.AspNetCore.Builder.AppLinksEndpointRouteBuilderExtensions.MapAppLinks(this Microsoft.AspNetCore.Routing.IEndpointRouteBuilder! endpoints) -> Microsoft.AspNetCore.Builder.IEndpointConventionBuilder!
+static Microsoft.Extensions.DependencyInjection.AppLinksServiceCollectionExtensions.AddAppLinks(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, Microsoft.Extensions.Configuration.IConfiguration! configuration) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Microsoft.Extensions.DependencyInjection.AppLinksServiceCollectionExtensions.AddAppLinks(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, System.Action<MasonLab.AspNetCore.AppLinks.AppLinksOptions!>! configure) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
