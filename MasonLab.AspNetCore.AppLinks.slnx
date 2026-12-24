@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MasonLab.AspNetCore.AppLinks/MasonLab.AspNetCore.AppLinks.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MasonLab.AspNetCore.AppLinks.Tests/MasonLab.AspNetCore.AppLinks.Tests.csproj" />
+  </Folder>
+</Solution>
