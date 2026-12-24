@@ -7,8 +7,9 @@ internal sealed class AppLinkDocuments
 {
     public AppLinkDocuments(AppLinksOptions options)
     {
-        AssetLinks = options.Android.Count == 0 ? null : WriteAssetLinks(options.Android);
-        var apple = options.Apple.Where(app => app.UniversalLinks || app.WebCredentials).ToList();
+        var android = AppLinkCompleteness.Served(options).ToList();
+        AssetLinks = android.Count == 0 ? null : WriteAssetLinks(android);
+        var apple = AppLinkCompleteness.ServedApple(options).Where(app => app.UniversalLinks || app.WebCredentials).ToList();
         AppleAppSiteAssociation = apple.Count == 0 ? null : WriteAppleAppSiteAssociation(apple);
         CacheControl = options.CacheDuration <= TimeSpan.Zero
             ? "no-cache"

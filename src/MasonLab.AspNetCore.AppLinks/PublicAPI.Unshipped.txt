@@ -32,3 +32,5 @@ Microsoft.Extensions.DependencyInjection.AppLinksServiceCollectionExtensions
 static Microsoft.AspNetCore.Builder.AppLinksEndpointRouteBuilderExtensions.MapAppLinks(this Microsoft.AspNetCore.Routing.IEndpointRouteBuilder! endpoints) -> Microsoft.AspNetCore.Builder.IEndpointConventionBuilder!
 static Microsoft.Extensions.DependencyInjection.AppLinksServiceCollectionExtensions.AddAppLinks(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, Microsoft.Extensions.Configuration.IConfiguration! configuration) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
 static Microsoft.Extensions.DependencyInjection.AppLinksServiceCollectionExtensions.AddAppLinks(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, System.Action<MasonLab.AspNetCore.AppLinks.AppLinksOptions!>! configure) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+MasonLab.AspNetCore.AppLinks.AppLinksOptions.SkipIncompleteApps.get -> bool
+MasonLab.AspNetCore.AppLinks.AppLinksOptions.SkipIncompleteApps.set -> void

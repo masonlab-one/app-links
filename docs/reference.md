@@ -19,6 +19,7 @@ _Step 5 of 6 in the [reading order](README.md#reading-order)._
 | `Android` | empty | The Android apps. Empty: the Android file answers 404. |
 | `Apple` | empty | The Apple apps. Empty: the Apple file answers 404. |
 | `CacheDuration` | 1 hour | `Cache-Control: public, max-age`. Zero sends `no-cache`. Negative is refused. |
+| `SkipIncompleteApps` | `false` | Leave out, with a startup warning, an Android app with no package name or no fingerprint, and an Apple app with no app id. Off: such an app is refused. Malformed values are refused either way. |
 | `SectionName` (constant) | `AppLinks` | The usual configuration section. |
 
 ## `AndroidAppLink`
