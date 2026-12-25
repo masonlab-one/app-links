@@ -15,8 +15,26 @@ _Step 6 of 6 in the [reading order](README.md#reading-order)._
 
 ## The app refuses to start with `OptionsValidationException`
 
-The message names each bad setting by its path, for example `AppLinks:Android:0:Sha256CertFingerprints`. Fix those
-entries; the rules are in the [API reference](reference.md).
+The message names each bad setting by the key it was bound from, under the section you passed to `AddAppLinks`, for
+example `Mobile:Links:Android:0:Sha256CertFingerprints`, and the app by its package name or app id when that is valid:
+`(Android app com.example.app)`. Options set in code are named by list position instead, such as `Android[0]`. Fix
+those entries; the rules are in the [API reference](reference.md).
+
+## An app isn't ready yet
+
+The package name is often known long before the release signing key's fingerprint, and a staging site may have only one
+platform. Set `SkipIncompleteApps` to `true` to leave such an app out instead of refusing to start:
+
+```json
+{
+  "AppLinks": {
+    "SkipIncompleteApps": true,
+    "Android": [ { "PackageName": "com.example.app" } ]
+  }
+}
+```
+
+The app is logged as a warning at startup and left out of the served file. A malformed value still stops the app.
 
 ## The file answers 404
 

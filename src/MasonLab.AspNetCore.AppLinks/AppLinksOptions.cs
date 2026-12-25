@@ -20,4 +20,11 @@ public sealed class AppLinksOptions
     /// zero sends <c>no-cache</c>.
     /// </summary>
     public TimeSpan CacheDuration { get; set; } = TimeSpan.FromHours(1);
+
+    /// <summary>
+    /// Leaves out, with a warning at startup, an app still being set up: an Android app with no package name or no
+    /// fingerprint, or an Apple app with no app id. Off by default, so such an app stops the host from starting. A
+    /// malformed value fails either way.
+    /// </summary>
+    public bool SkipIncompleteApps { get; set; }
 }

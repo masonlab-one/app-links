@@ -59,7 +59,8 @@ dotnet add package MasonLab.AspNetCore.AppLinks
 
 - **Several apps per site.** List each app (a customer app and an admin app, or a debug build) as its own entry.
 - **Checked at startup.** A malformed package name, fingerprint, app id or path, or an app listed twice, stops the app
-  with a message naming the setting.
+  with a message naming the setting by its configuration key and the app by its package name or app id. Set
+  `SkipIncompleteApps` to leave out an app that isn't fully set up yet.
 - **Served right.** `application/json`, `Cache-Control: public, max-age=3600` (change it with `CacheDuration`),
   `GET` and `HEAD`, anonymous even behind a fallback authorization policy, and left out of OpenAPI documents.
 - **404 when empty.** A platform with no app answers 404, so a site without an iOS app doesn't claim one.
