@@ -7,6 +7,8 @@ in `PublicAPI.*.txt`) needs a new major version.
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-25
+
 ### Added
 
 - `AppLinksOptions.SkipIncompleteApps` (off by default) leaves out, with a warning at startup, an Android app with no
